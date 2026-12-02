@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://detalpro1.ru/sitemap.xml
