@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Детали на заказ — 3D-печать, ТПА, фрезеровка</title>
+    <meta name="description" content="ДетальПро — изготовление деталей на заказ: 3D-печать, литьё на ТПА, фрезеровка и токарная обработка металла от 1 шт. до серийной партии." />
+    <title>ДетальПро — 3D-печать, литьё на ТПА и металлообработка на заказ</title>
     <style>
-        /* ------------------ СТИЛИ (без изменений) ------------------ */
         * {
             margin: 0;
             padding: 0;
@@ -106,7 +106,7 @@
             font-size: 18px;
             color: #475569;
             margin: 16px 0 24px;
-            max-width: 550px;
+            max-width: 560px;
         }
 
         .hero-buttons {
@@ -127,10 +127,14 @@
             transition: 0.3s;
             box-shadow: 0 8px 24px rgba(37, 99, 235, 0.3);
         }
-        .btn-primary:hover {
+        .btn-primary:hover:not(:disabled) {
             background: #1d4ed8;
-            transform: translateY(-3px);
+            transform: translateY(-2px);
             box-shadow: 0 12px 32px rgba(37, 99, 235, 0.4);
+        }
+        .btn-primary:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
         }
 
         .btn-outline {
@@ -147,31 +151,27 @@
         .btn-outline:hover {
             border-color: #2563eb;
             color: #2563eb;
-            transform: translateY(-3px);
+            transform: translateY(-2px);
         }
 
         .hero-image {
             flex: 1 1 380px;
-            min-height: 280px;
-            border-radius: 30px;
+            height: 340px;
+            border-radius: 28px;
             overflow: hidden;
             background: #1e293b;
-            display: flex;
-            align-items: center;
-            justify-content: center;
             border: 1px solid #334155;
         }
         .hero-image img {
             width: 100%;
             height: 100%;
-            min-height: 280px;
             object-fit: cover;
             display: block;
         }
 
         .stats {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
             gap: 16px;
             padding: 30px 0 20px;
             border-top: 1px solid #e2e8f0;
@@ -216,12 +216,9 @@
         .about-grid .image-placeholder {
             border-radius: 24px;
             overflow: hidden;
-            height: 350px;
+            height: 340px;
             background: #1e293b;
             position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
             border: 1px solid #334155;
         }
         .about-grid .image-placeholder img {
@@ -235,9 +232,9 @@
             bottom: 16px;
             left: 50%;
             transform: translateX(-50%);
-            background: rgba(0,0,0,0.7);
+            background: rgba(15, 23, 42, 0.85);
             color: #fff;
-            padding: 6px 16px;
+            padding: 6px 18px;
             border-radius: 40px;
             font-size: 12px;
             font-weight: 600;
@@ -245,8 +242,8 @@
             gap: 20px;
             white-space: nowrap;
         }
-        .about-grid .image-placeholder .before-after span:first-child { color: #ef4444; }
-        .about-grid .image-placeholder .before-after span:last-child { color: #22c55e; }
+        .about-grid .image-placeholder .before-after span:first-child { color: #f87171; }
+        .about-grid .image-placeholder .before-after span:last-child { color: #4ade80; }
         .about-grid h3 {
             font-size: 26px;
             margin-bottom: 12px;
@@ -281,21 +278,21 @@
         }
         .service-card {
             background: #fff;
-            padding: 30px 24px 34px;
+            padding: 24px;
             border-radius: 20px;
             border: 1px solid #e2e8f0;
             transition: 0.3s;
             text-align: center;
         }
         .service-card:hover {
-            transform: translateY(-8px);
+            transform: translateY(-6px);
             box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
             border-color: #2563eb;
         }
         .service-card .service-img {
             width: 100%;
-            height: 180px;
-            border-radius: 12px;
+            height: 190px;
+            border-radius: 14px;
             object-fit: cover;
             margin: 0 auto 14px;
             display: block;
@@ -340,9 +337,6 @@
             border-radius: 40px;
             margin: 10px 0;
         }
-        .details .container {
-            padding: 0 24px;
-        }
         .details-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -358,14 +352,13 @@
         }
         .detail-item:hover {
             border-color: #2563eb;
-            transform: scale(1.03);
+            transform: scale(1.02);
         }
         .detail-item .detail-img {
             width: 100%;
-            height: 120px;
+            height: 130px;
             border-radius: 10px;
             margin: 0 auto 8px;
-            display: block;
             background: #f1f5f9;
             overflow: hidden;
         }
@@ -390,12 +383,12 @@
         }
         .tech-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 24px;
         }
         .tech-item {
             background: #fff;
-            padding: 24px 20px;
+            padding: 22px 20px;
             border-radius: 16px;
             border: 1px solid #e2e8f0;
             text-align: center;
@@ -406,10 +399,9 @@
         }
         .tech-item .tech-img {
             width: 100%;
-            height: 140px;
+            height: 150px;
             border-radius: 10px;
             margin: 0 auto 10px;
-            display: block;
             background: #f1f5f9;
             overflow: hidden;
         }
@@ -434,18 +426,13 @@
             border-radius: 40px;
             margin: 10px 0;
         }
-        .steps .container {
-            padding: 0 24px;
-        }
         .steps-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
             gap: 24px;
-            counter-reset: step;
         }
         .step-item {
             text-align: center;
-            position: relative;
         }
         .step-item .step-number {
             display: inline-block;
@@ -472,7 +459,7 @@
         }
         .testimonials-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
             gap: 24px;
         }
         .testimonial-item {
@@ -568,17 +555,6 @@
             max-width: 460px;
             width: 100%;
             position: relative;
-            animation: fadeIn 0.3s ease;
-        }
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: scale(0.95);
-            }
-            to {
-                opacity: 1;
-                transform: scale(1);
-            }
         }
         .modal .close {
             position: absolute;
@@ -589,7 +565,6 @@
             color: #94a3b8;
             background: none;
             border: none;
-            transition: 0.2s;
         }
         .modal .close:hover {
             color: #0f172a;
@@ -610,7 +585,6 @@
             border-radius: 12px;
             font-size: 15px;
             margin-bottom: 12px;
-            transition: 0.2s;
         }
         .modal input:focus,
         .modal textarea:focus {
@@ -623,6 +597,13 @@
             padding: 14px;
             font-size: 17px;
         }
+        .form-status {
+            margin-top: 12px;
+            font-size: 14px;
+            text-align: center;
+            color: #334155;
+            min-height: 20px;
+        }
 
         footer {
             background: #0f172a;
@@ -633,7 +614,7 @@
         }
         footer .footer-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
             gap: 24px;
             margin-bottom: 24px;
         }
@@ -646,21 +627,30 @@
             color: #94a3b8;
             text-decoration: none;
             display: block;
-            margin: 3px 0;
+            margin: 4px 0;
             transition: 0.2s;
             font-size: 14px;
         }
         footer a:hover {
             color: #fff;
         }
-        footer .social-icons {
+        footer .social-links {
             display: flex;
-            gap: 14px;
-            font-size: 26px;
-            margin-top: 6px;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
         }
-        footer .social-icons a {
+        footer .social-links a {
             display: inline-block;
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 6px 12px;
+            border-radius: 10px;
+            font-size: 13px;
+        }
+        footer .social-links a:hover {
+            background: #2563eb;
+            color: #fff;
         }
         footer .copyright {
             border-top: 1px solid #1e293b;
@@ -701,24 +691,18 @@
             .hero-text {
                 text-align: center;
             }
-            .hero-image {
-                min-height: 200px;
-            }
-            .hero-image img {
-                min-height: 200px;
+            .hero-image,
+            .about-grid .image-placeholder {
+                height: 220px;
             }
             .stats {
                 grid-template-columns: 1fr 1fr;
-            }
-            .about-grid .image-placeholder {
-                height: 220px;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- ===== ХЕДЕР ===== -->
     <header class="container">
         <div class="logo">⚙️ <span>Деталь</span>Про</div>
         <nav>
@@ -733,92 +717,86 @@
         </div>
     </header>
 
-    <!-- ===== ГЕРОЙ ===== -->
     <section class="container hero">
         <div class="hero-text">
             <div class="badge">🔧 Полный цикл производства</div>
             <h1>Любые детали из <span>пластика</span> и <span>металла</span></h1>
             <p>
-                3D-печать, литьё на ТПА, фрезеровка на ЧПУ. Восстановим даже по обломку.
-                От одной штуки до серийной партии.
+                3D-печать, литьё на ТПА, фрезеровка и токарная обработка на ЧПУ.
+                Изготавливаем по образцу, обломку или CAD-модели — от 1 штуки до серийной партии.
             </p>
             <div class="hero-buttons">
                 <button class="btn-primary" onclick="openModal()">📩 Обсудить заказ</button>
-                <button class="btn-outline" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">Что я делаю</button>
+                <button class="btn-outline" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">Примеры изделий</button>
             </div>
         </div>
         <div class="hero-image">
-            <img src="https://i.ibb.co/5h5GYnJj/bffa0108-a3a2-877d-dea1-f9ebf858f5c8.webp" alt="Бронзовые детали на производстве" />
+            <img src="assets/img/hero-parts.jpg" alt="Точёные и фрезерованные детали из бронзы и латуни" />
         </div>
     </section>
 
-    <!-- ===== СТАТИСТИКА ===== -->
     <div class="container stats">
-        <div class="stat-item"><div class="number">500+</div><div class="label">Деталей изготовлено</div></div>
-        <div class="stat-item"><div class="number">98%</div><div class="label">Точность соответствия</div></div>
-        <div class="stat-item"><div class="number">6 лет</div><div class="label">Опыта в производстве</div></div>
-        <div class="stat-item"><div class="number">4.9 ★</div><div class="label">Средний рейтинг</div></div>
+        <div class="stat-item"><div class="number">500+</div><div class="label">Изготовленных позиций</div></div>
+        <div class="stat-item"><div class="number">до 0,01 мм</div><div class="label">Точность обработки</div></div>
+        <div class="stat-item"><div class="number">6 лет</div><div class="label">Практического опыта</div></div>
+        <div class="stat-item"><div class="number">от 1 шт.</div><div class="label">До серийных партий</div></div>
     </div>
 
-    <!-- ===== О НАС - НОВОЕ ФОТО "ДО И ПОСЛЕ" ===== -->
     <section class="about container" id="about">
         <div class="about-grid">
             <div class="image-placeholder">
-                <!-- НОВОЕ ФОТО: ДО И ПОСЛЕ ВОССТАНОВЛЕНИЯ -->
-                <img src="https://i.ibb.co/7JHP3M7K/image.jpg" alt="Деталь до и после восстановления" />
+                <img src="assets/img/hero-parts.jpg" alt="Восстановление и изготовление деталей на заказ" />
                 <div class="before-after">
-                    <span>❌ Сломана</span>
-                    <span>✅ Восстановлена</span>
+                    <span>❌ Износ / поломка</span>
+                    <span>✅ Новая деталь</span>
                 </div>
             </div>
             <div>
-                <h3>Сломалась деталь? Восстановлю даже по обломку!</h3>
+                <h3>Сломалась деталь? Восстановим по образцу или обломку</h3>
                 <p>
-                    Ручка, шестеренка, кронштейн или корпус — я изготовлю любую деталь 
-                    по вашему образцу, чертежу или даже по обломкам. Работаю с пластиком 
-                    и металлом, от штучных изделий до крупных серий.
+                    Шестерня, втулка, кронштейн, корпус или переходник — восстановим геометрию по образцу,
+                    чертежу, 3D-модели или фрагментам. Подбираем материал под реальные нагрузки и условия работы.
                 </p>
                 <ul>
-                    <li>3D-печать и прототипирование</li>
-                    <li>Литьё под давлением (ТПА) от 100 шт.</li>
-                    <li>Фрезеровка и токарная обработка металла</li>
-                    <li>Точность до 0,01 мм</li>
+                    <li>3D-печать и быстрое прототипирование</li>
+                    <li>Литьё под давлением (ТПА) малыми и крупными сериями</li>
+                    <li>Фрезерная и токарная обработка металлов</li>
+                    <li>Контроль размеров и отправка по России</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- ===== УСЛУГИ ===== -->
     <section class="services container" id="services">
-        <h2 class="section-title">Мои возможности</h2>
-        <p class="section-subtitle">Пластик, металл, прототипирование — под любую задачу</p>
+        <h2 class="section-title">Направления работы</h2>
+        <p class="section-subtitle">Подбираем технологию под тираж, нагрузки и бюджет</p>
         <div class="services-grid">
 
             <div class="service-card">
-                <img src="https://i.ibb.co/VYtrcbJw/3-D.jpg" alt="3D-печать деталей" class="service-img" />
+                <img src="assets/img/service-3d.jpg" alt="3D-печать деталей" class="service-img" />
                 <h4>3D-печать</h4>
-                <span class="sub">Штучно и мелкие партии</span>
-                <p>Шестеренки, ручки, кнопки, корпуса, клипсы, втулки, прототипы для тестирования.</p>
+                <span class="sub">Штучно и мелкосерийно</span>
+                <p>Функциональные детали, корпуса, втулки, кронштейны и прототипы для проверки сборки.</p>
                 <div class="materials">
-                    <span>PETG</span><span>ABS</span><span>PLA</span><span>нейлон</span>
+                    <span>PETG</span><span>ABS</span><span>PA / Нейлон</span><span>Инженерные полимеры</span>
                 </div>
             </div>
 
             <div class="service-card">
-                <img src="https://i.ibb.co/wF1PBLfJ/image.jpg" alt="Литьё пластиковых деталей на ТПА" class="service-img" />
+                <img src="assets/img/service-tpa.jpg" alt="Литьё пластиковых деталей на ТПА" class="service-img" />
                 <h4>Литьё на ТПА</h4>
-                <span class="sub">Серийно от 100 до 100 000+ шт.</span>
-                <p>Экономически выгодно для больших партий. Проектирую оснастку под вашу задачу.</p>
+                <span class="sub">Серийно от сотен до десятков тысяч шт.</span>
+                <p>Стабильная геометрия и выгодная себестоимость на тиражах. Проектирование и изготовление оснастки.</p>
                 <div class="materials">
-                    <span>ПА</span><span>ПП</span><span>ПЭ</span><span>ПВХ</span><span>АБС</span><span>ПС</span>
+                    <span>ПА</span><span>ПП</span><span>ПЭ</span><span>АБС</span><span>ПВХ</span><span>ПС</span>
                 </div>
             </div>
 
             <div class="service-card">
-                <img src="https://i.ibb.co/ymmHPQQq/image.jpg" alt="Фрезеровка металлических деталей" class="service-img" />
-                <h4>Фрезеровка металла</h4>
+                <img src="assets/img/service-cnc.jpg" alt="Металлообработка на ЧПУ" class="service-img" />
+                <h4>Металлообработка</h4>
                 <span class="sub">Штучно и серийно</span>
-                <p>3-х и 5-ти осевая обработка, токарка, сверление, резьба. Точность до 0,01 мм.</p>
+                <p>Фрезерные и токарные работы, отверстия, резьба и посадочные поверхности с высокой точностью.</p>
                 <div class="materials">
                     <span>Сталь</span><span>Алюминий</span><span>Латунь</span><span>Бронза</span><span>Титан</span>
                 </div>
@@ -827,195 +805,189 @@
         </div>
     </section>
 
-    <!-- ===== ПРИМЕРЫ ДЕТАЛЕЙ ===== -->
     <section class="details" id="details">
         <div class="container">
-            <h2 class="section-title">Что я изготавливаю</h2>
-            <p class="section-subtitle">Реальные примеры деталей, которые уже сделаны на заказ</p>
+            <h2 class="section-title">Примеры изделий</h2>
+            <p class="section-subtitle">Типовые задачи, которые мы выполняем для частных клиентов и компаний</p>
             <div class="details-grid">
                 <div class="detail-item">
                     <div class="detail-img">
-                        <img src="https://i.ibb.co/r2kYYPb1/image.webp" alt="Шестерёнки и валы" />
+                        <img src="assets/img/hero-parts.jpg" alt="Шестерёнки и валы" />
                     </div>
-                    <div class="name">Шестерёнки, валы</div>
-                    <div class="desc">Для миксеров, мясорубок, стиральных машин</div>
+                    <div class="name">Шестерёнки и валы</div>
+                    <div class="desc">Для приводов, редукторов и техники</div>
                 </div>
                 <div class="detail-item">
                     <div class="detail-img">
-                        <img src="https://i.ibb.co/wNLX7MpS/image.jpg" alt="Ручки и кнопки" />
+                        <img src="assets/img/details-polymers.jpg" alt="Ручки и элементы управления" />
                     </div>
-                    <div class="name">Ручки, кнопки, диски</div>
-                    <div class="desc">Для плит, духовок, холодильников</div>
+                    <div class="name">Ручки и кнопки</div>
+                    <div class="desc">Органы управления и фиксации</div>
                 </div>
                 <div class="detail-item">
                     <div class="detail-img">
-                        <img src="https://i.ibb.co/Qyt034D/image.jpg" alt="Клипсы и фиксаторы" />
+                        <img src="assets/img/service-tpa.jpg" alt="Клипсы и направляющие" />
                     </div>
-                    <div class="name">Клипсы, фиксаторы</div>
-                    <div class="desc">Направляющие для ящиков, дверок, полок</div>
+                    <div class="name">Клипсы и фиксаторы</div>
+                    <div class="desc">Крепёж и направляющие элементы</div>
                 </div>
                 <div class="detail-item">
                     <div class="detail-img">
-                        <img src="https://i.ibb.co/TMqqMGzY/image.jpg" alt="Корпуса и крышки" />
+                        <img src="assets/img/details-polymers.jpg" alt="Корпуса и крышки" />
                     </div>
-                    <div class="name">Корпуса, крышки</div>
-                    <div class="desc">Для приборов и электроники</div>
+                    <div class="name">Корпуса и крышки</div>
+                    <div class="desc">Для приборов, блоков и электроники</div>
                 </div>
                 <div class="detail-item">
                     <div class="detail-img">
-                        <img src="https://i.ibb.co/pBMwPzWT/image.jpg" alt="Переходники и втулки" />
+                        <img src="assets/img/tech-lathe.jpg" alt="Переходники и втулки" />
                     </div>
-                    <div class="name">Переходники, втулки</div>
-                    <div class="desc">Ремонтные и адаптирующие детали</div>
+                    <div class="name">Переходники и втулки</div>
+                    <div class="desc">Ремонтные и стыковочные детали</div>
                 </div>
                 <div class="detail-item">
                     <div class="detail-img">
-                        <img src="https://i.ibb.co/6JfXxsvS/image.jpg" alt="Прототипы" />
+                        <img src="assets/img/service-3d.jpg" alt="Прототипы и оснастка" />
                     </div>
-                    <div class="name">Прототипы</div>
-                    <div class="desc">Для тестирования и презентаций</div>
+                    <div class="name">Прототипы и оснастка</div>
+                    <div class="desc">Для испытаний, мелкосерий и сборки</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== ОБОРУДОВАНИЕ ===== -->
     <section class="tech container" id="tech">
         <h2 class="section-title">Оборудование и технологии</h2>
-        <p class="section-subtitle">Современный парк станков для любых задач</p>
+        <p class="section-subtitle">Производственная база под штучные и серийные задачи</p>
         <div class="tech-grid">
             <div class="tech-item">
                 <div class="tech-img">
-                    <img src="https://i.ibb.co/Q3sKG25w/3.jpg" alt="3D-принтер" />
+                    <img src="assets/img/service-3d.jpg" alt="3D-принтеры" />
                 </div>
                 <h4>3D-принтеры</h4>
-                <p>FDM-печать с высокой точностью. Слой от 0,1 мм.</p>
+                <p>Аддитивное производство прототипов и функциональных деталей.</p>
             </div>
             <div class="tech-item">
                 <div class="tech-img">
-                    <img src="https://i.ibb.co/whWCrhYZ/image.webp" alt="Термопластавтомат" />
+                    <img src="assets/img/service-tpa.jpg" alt="Термопластавтомат" />
                 </div>
                 <h4>ТПА (литьё)</h4>
-                <p>Термопластавтоматы для серийного выпуска пластиковых изделий.</p>
+                <p>Литьё полимерных изделий под давлением для серийных партий.</p>
             </div>
             <div class="tech-item">
                 <div class="tech-img">
-                    <img src="https://i.ibb.co/tMTz7pXd/image.webp" alt="Фрезерный станок с ЧПУ" />
+                    <img src="assets/img/service-cnc.jpg" alt="Фрезерные станки с ЧПУ" />
                 </div>
                 <h4>Фрезерные станки ЧПУ</h4>
-                <p>3-х и 5-ти осевая обработка металла. Точность до 0,01 мм.</p>
+                <p>Точная обработка корпусных и фасонных деталей из металла.</p>
             </div>
             <div class="tech-item">
                 <div class="tech-img">
-                    <img src="https://i.ibb.co/WNGpMMH8/image.jpg" alt="Токарный станок" />
+                    <img src="assets/img/tech-lathe.jpg" alt="Токарные станки" />
                 </div>
                 <h4>Токарные станки</h4>
-                <p>Обработка валов, втулок, крепёжных элементов.</p>
+                <p>Обработка тел вращения, валов, осей и втулок.</p>
             </div>
         </div>
     </section>
 
-    <!-- ===== ЭТАПЫ РАБОТЫ ===== -->
     <section class="steps">
         <div class="container">
             <h2 class="section-title">Как мы работаем</h2>
-            <p class="section-subtitle">Просто пришлите фото или чертёж — я предложу решение</p>
+            <p class="section-subtitle">Пришлите исходные данные — предложим оптимальный вариант изготовления</p>
             <div class="steps-grid">
                 <div class="step-item">
                     <div class="step-number">1</div>
-                    <h4>Присылаете задачу</h4>
-                    <p>Фото, чертёж, эскиз или просто описание</p>
+                    <h4>Заявка и данные</h4>
+                    <p>Фото, чертёж, 3D-модель или образец</p>
                 </div>
                 <div class="step-item">
                     <div class="step-number">2</div>
-                    <h4>Расчёт стоимости</h4>
-                    <p>Называю цену и сроки. Предлагаю оптимальный способ</p>
+                    <h4>Расчёт и подбор</h4>
+                    <p>Оцениваем стоимость, сроки и технологию</p>
                 </div>
                 <div class="step-item">
                     <div class="step-number">3</div>
                     <h4>Согласование</h4>
-                    <p>Обсуждаем нюансы: материал, точность, допуски</p>
+                    <p>Уточняем материал, допуски и объём</p>
                 </div>
                 <div class="step-item">
                     <div class="step-number">4</div>
-                    <h4>Изготовление</h4>
-                    <p>Производство, контроль качества и отправка</p>
+                    <h4>Изготовление и доставка</h4>
+                    <p>Выпускаем партию и отправляем заказчику</p>
                 </div>
             </div>
             <p style="text-align:center; margin-top:24px; color:#64748b; font-size:15px;">
-                📦 Отправка: Почта, СДЭК, курьер по городу (по договорённости)
+                📦 Доставка: СДЭК, Почта России или самовывоз / доставка по городу по договорённости
             </p>
         </div>
     </section>
 
-    <!-- ===== ОТЗЫВЫ ===== -->
     <section class="testimonials container" id="testimonials">
         <h2 class="section-title">Отзывы клиентов</h2>
-        <p class="section-subtitle">Реальные люди, реальные детали</p>
+        <p class="section-subtitle">Обратная связь по выполненным заказам</p>
         <div class="testimonials-grid">
             <div class="testimonial-item">
                 <div class="stars">★★★★★</div>
-                <p>«Сломалась шестерёнка в мясорубке — новая не продаётся. Сделали за 2 дня, подошла идеально. Спасибо!»</p>
+                <p>«Нужна была замена изношенной шестерни, которую не найти в продаже. Восстановили быстро, размер подошёл без доработок.»</p>
                 <div class="author">Сергей П.</div>
-                <div class="role">Ремонт бытовой техники</div>
+                <div class="role">Ремонт оборудования</div>
             </div>
             <div class="testimonial-item">
                 <div class="stars">★★★★★</div>
-                <p>«Заказывал партию корпусов для электроники. Всё точно по размерам, пластик качественный. Очень доволен.»</p>
+                <p>«Заказывали партию корпусных элементов. Геометрия ровная, материал соответствует задаче, сроки соблюдены.»</p>
                 <div class="author">Алексей М.</div>
-                <div class="role">Производитель электроники</div>
+                <div class="role">Производство электроники</div>
             </div>
             <div class="testimonial-item">
                 <div class="stars">★★★★★</div>
-                <p>«Нужен был прототип детали за 3 дня. Сделали, ещё и доработали по моим замечаниям. Буду заказывать серию.»</p>
+                <p>«Оперативно собрали прототип для проверки узла и помогли скорректировать конструкцию перед запуском серии.»</p>
                 <div class="author">Елена К.</div>
                 <div class="role">Инженер-конструктор</div>
             </div>
         </div>
     </section>
 
-    <!-- ===== FAQ ===== -->
     <section class="faq container" id="faq">
-        <h2 class="section-title">Часто задаваемые вопросы</h2>
-        <p class="section-subtitle">Всё, что нужно знать о заказе деталей</p>
+        <h2 class="section-title">Частые вопросы</h2>
+        <p class="section-subtitle">Ответы на основные вопросы перед оформлением заказа</p>
         <div class="faq-list">
             <div class="faq-item active">
-                <div class="question">Что нужно, чтобы заказать деталь? <span class="arrow">▼</span></div>
-                <div class="answer">Достаточно прислать фото, чертёж или эскиз. Если деталь сломана — можно прислать обломки, я восстановлю по ним. Также принимаю 3D-модели в любом формате.</div>
+                <div class="question">Что нужно прислать для расчёта? <span class="arrow">▼</span></div>
+                <div class="answer">Подойдут фото, чертёж, эскиз, 3D-модель (STEP/STL) или образец/обломки детали. Если данных мало — опишите задачу, поможем разобраться.</div>
             </div>
             <div class="faq-item">
-                <div class="question">Какие сроки изготовления? <span class="arrow">▼</span></div>
-                <div class="answer">3D-печать — от 1 дня. Фрезеровка металла — от 2 дней. Литьё на ТПА (серия) — от 5 дней, зависит от сложности оснастки и объёма партии.</div>
+                <div class="question">Какие ориентировочные сроки? <span class="arrow">▼</span></div>
+                <div class="answer">Сроки зависят от сложности детали, материала и загруженности: простые детали на 3D-печати и металлообработке часто готовы за несколько дней, серийное литьё рассчитывается индивидуально.</div>
             </div>
             <div class="faq-item">
-                <div class="question">Сколько это стоит? <span class="arrow">▼</span></div>
-                <div class="answer">Цена зависит от сложности, материала и способа изготовления. Просто пришлите задачу — я назову точную стоимость. Это бесплатно и ни к чему не обязывает.</div>
+                <div class="question">Сколько стоит изготовление? <span class="arrow">▼</span></div>
+                <div class="answer">Стоимость зависит от технологии, материала, объёма партии и трудоёмкости. Предварительный расчёт делаем после изучения задачи.</div>
             </div>
             <div class="faq-item">
-                <div class="question">Делаете серийные партии? <span class="arrow">▼</span></div>
-                <div class="answer">Да! От 100 до 100 000+ пластиковых деталей методом литья на ТПА. Также изготавливаю металлические детали серийно на фрезерных станках с ЧПУ.</div>
+                <div class="question">Работаете ли с серийными партиями? <span class="arrow">▼</span></div>
+                <div class="answer">Да, выполняем как единичные заказы и прототипы, так и серийные партии на ТПА и станках с ЧПУ.</div>
             </div>
             <div class="faq-item">
-                <div class="question">Как происходит оплата и доставка? <span class="arrow">▼</span></div>
-                <div class="answer">Оплата: предоплата 50%, остальное по факту готовности. Отправка: Почта России, СДЭК, курьер по городу (по договорённости).</div>
+                <div class="question">Как организованы оплата и доставка? <span class="arrow">▼</span></div>
+                <div class="answer">Условия оплаты согласовываем индивидуально перед запуском в работу. Отправляем заказы транспортными компаниями (например, СДЭК), почтой или передаём лично по договорённости.</div>
             </div>
         </div>
     </section>
 
-    <!-- ===== ФУТЕР ===== -->
     <footer>
         <div class="container">
             <div class="footer-grid">
                 <div>
                     <h5>⚙️ <span style="color:#3b82f6;">Деталь</span>Про</h5>
-                    <p style="color:#94a3b8; max-width:200px; font-size:14px;">Изготовление пластиковых и металлических деталей на заказ. 3D-печать, ТПА, фрезеровка.</p>
+                    <p style="color:#94a3b8; max-width:240px; font-size:14px;">Изготовление деталей из пластика и металла на заказ: 3D-печать, литьё на ТПА, механообработка.</p>
                 </div>
                 <div>
-                    <h5>Услуги</h5>
-                    <a href="#">3D-печать</a>
-                    <a href="#">Литьё на ТПА</a>
-                    <a href="#">Фрезеровка металла</a>
-                    <a href="#">Прототипирование</a>
+                    <h5>Направления</h5>
+                    <a href="#services">3D-печать</a>
+                    <a href="#services">Литьё на ТПА</a>
+                    <a href="#services">Металлообработка</a>
+                    <a href="#details">Примеры изделий</a>
                 </div>
                 <div>
                     <h5>Контакты</h5>
@@ -1023,37 +995,39 @@
                     <a href="mailto:pro3ddetal@yandex.ru">✉️ pro3ddetal@yandex.ru</a>
                     <p style="color:#94a3b8; font-size:14px; margin-top:8px; line-height:1.6;">
                         📍 г. Рязань, Соборная улица, д. 52
-                    <div class="social-icons">
-                        <a href="#">📱</a>
-                        <a href="#">💬</a>
-                        <a href="#">📘</a>
-                        <a href="#">📺</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a>
+                        <a href="https://wa.me/79308306377" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                     </div>
-                    <p style="color:#94a3b8; font-size:13px; margin-top:6px;">WhatsApp, Telegram</p>
                 </div>
             </div>
-            <div class="copyright">© 2026 ДетальПро. Все права защищены. Изготовление деталей на заказ.</div>
+            <div class="copyright">© 2026 ДетальПро. Все права защищены.</div>
         </div>
     </footer>
 
-    <!-- ===== МОДАЛЬНОЕ ОКНО ===== -->
     <div class="modal-overlay" id="modalOverlay">
         <div class="modal">
             <button class="close" onclick="closeModal()">✕</button>
             <h2>📩 Обсудить заказ</h2>
-            <p>Пришлите фото детали или описание задачи — я отвечу в течение 30 минут.</p>
-            <form onsubmit="event.preventDefault(); alert('✅ Спасибо! Я свяжусь с вами в ближайшее время.'); closeModal();">
-                <input type="text" placeholder="Ваше имя" required />
-                <input type="tel" placeholder="Телефон или Telegram" required />
-                <input type="email" placeholder="Email (необязательно)" />
-                <textarea rows="3" placeholder="Опишите деталь: для чего, материал, количество, срочность..."></textarea>
-                <button type="submit" class="btn-primary">Отправить заявку</button>
+            <p>Оставьте контакты и краткое описание задачи — свяжемся для уточнения деталей и расчёта.</p>
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <input type="text" id="orderName" placeholder="Ваше имя" required />
+                <input type="tel" id="orderContact" placeholder="Телефон или Telegram" required />
+                <input type="email" id="orderEmail" placeholder="Email (необязательно)" />
+                <textarea id="orderMessage" rows="3" placeholder="Опишите деталь: назначение, материал, количество, сроки..."></textarea>
+                <button type="submit" id="submitBtn" class="btn-primary">Отправить заявку</button>
+                <div class="form-status" id="formStatus"></div>
             </form>
         </div>
     </div>
 
-    <!-- ===== СКРИПТЫ ===== -->
     <script>
+        // Замените на реальные значения после создания бота в @BotFather
+        const TELEGRAM_BOT_TOKEN = 'ВАШ_TELEGRAM_BOT_TOKEN';
+        const TELEGRAM_CHAT_ID = 'ВАШ_TELEGRAM_CHAT_ID';
+        const EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/pro3ddetal@yandex.ru';
+
         function openModal() {
             document.getElementById('modalOverlay').classList.add('active');
             document.body.style.overflow = 'hidden';
@@ -1062,6 +1036,83 @@
         function closeModal() {
             document.getElementById('modalOverlay').classList.remove('active');
             document.body.style.overflow = 'auto';
+        }
+
+        async function sendToTelegram(payload) {
+            if (!TELEGRAM_BOT_TOKEN.includes(':') || TELEGRAM_CHAT_ID.startsWith('ВАШ_')) {
+                return { ok: false, skipped: true };
+            }
+            const text = [
+                '📩 Новая заявка с сайта ДетальПро',
+                `👤 Имя: ${payload.name}`,
+                `📞 Контакт: ${payload.contact}`,
+                payload.email ? `✉️ Email: ${payload.email}` : null,
+                payload.message ? `🛠 Описание: ${payload.message}` : null
+            ].filter(Boolean).join('\n');
+
+            const res = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    chat_id: TELEGRAM_CHAT_ID,
+                    text
+                })
+            });
+            return { ok: res.ok };
+        }
+
+        async function sendToEmail(payload) {
+            const res = await fetch(EMAIL_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    _subject: 'Новая заявка с сайта ДетальПро',
+                    name: payload.name,
+                    contact: payload.contact,
+                    email: payload.email || 'не указан',
+                    message: payload.message || 'не указано'
+                })
+            });
+            return { ok: res.ok };
+        }
+
+        async function submitOrder(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submitBtn');
+            const statusEl = document.getElementById('formStatus');
+            const payload = {
+                name: document.getElementById('orderName').value.trim(),
+                contact: document.getElementById('orderContact').value.trim(),
+                email: document.getElementById('orderEmail').value.trim(),
+                message: document.getElementById('orderMessage').value.trim()
+            };
+
+            btn.disabled = true;
+            statusEl.textContent = 'Отправляем заявку...';
+
+            const results = await Promise.allSettled([
+                sendToTelegram(payload),
+                sendToEmail(payload)
+            ]);
+
+            const tgSent = results[0].status === 'fulfilled' && results[0].value.ok;
+            const mailSent = results[1].status === 'fulfilled' && results[1].value.ok;
+
+            btn.disabled = false;
+
+            if (tgSent || mailSent) {
+                statusEl.textContent = 'Заявка отправлена. Свяжемся в ближайшее время.';
+                e.target.reset();
+                setTimeout(() => {
+                    statusEl.textContent = '';
+                    closeModal();
+                }, 1500);
+            } else {
+                statusEl.textContent = 'Не удалось отправить автоматически. Проверьте настройки Telegram/почты или напишите на pro3ddetal@yandex.ru.';
+            }
         }
 
         document.getElementById('modalOverlay').addEventListener('click', function(e) {
